@@ -34,7 +34,7 @@ The script searches the following paths automatically (case-insensitive fallback
 
 
 Installation
-bashgit clone https://github.com/yourusername/recon.sh.git
+bashgit clone https://github.com/TitoSantana609/recon.sh.git
 cd recon.sh
 chmod +x recon.sh
 
